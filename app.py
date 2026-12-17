@@ -94,7 +94,7 @@ with st.form("booking_form"):
         booking_dt = st.date_input(
             "Booking date",
             value=today,
-            min_value=date(2015, 1, 1),
+            min_value=date(2013, 1, 1),
             max_value=date(today.year + 2, 12, 31),
             help="Date the reservation is created; used with Arrival date to compute lead time.",
         )

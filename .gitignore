@@ -1,0 +1,32 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv*/
+venv/
+env/
+
+# Datasets & large data files
+*.csv
+*.zip
+*.archive
+
+# Secrets & tokens
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+kaggle.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+
+# Instructor reference files & local notes (excluded from repo)
+app (2).py
+Penguins_ML_Project (1).ipynb
+Palmer_Penguins_ML_Student_Discussion_Guide (1).pdf
+doctor_notes.txt
